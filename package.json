@@ -24,8 +24,8 @@
   },
   "devDependencies": {
     "@solana/kit": "^8.6.0",
-    "@types/node": "^22.19.0",
-    "litesvm": "^1.6.2",
+    "@types/node": "^22.20.7",
+    "litesvm": "^1.6.3",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2"
   },
